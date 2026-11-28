@@ -1,0 +1,237 @@
+# Copyright (C) 2026
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SVG Media & Optimizer 1.2.0
+"
+"Report-Msgid-Bugs-To: 
+"
+"POT-Creation-Date: 2026-11-28 13:56+0000
+"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE
+"
+"Last-Translator: 
+"
+"Language-Team: 
+"
+"Language: 
+"
+"MIME-Version: 1.0
+"
+"Content-Type: text/plain; charset=UTF-8
+"
+"Content-Transfer-Encoding: 8bit
+"
+"X-Domain: svg-media-optimalizator
+"
+
+#: svg-media-optimalizator.php:219
+msgid "Compressed (svgz) files cannot be uploaded – please use a plain .svg file."
+msgstr ""
+
+#: svg-media-optimalizator.php:226
+msgid "You are not allowed to upload SVG files."
+msgstr ""
+
+#: svg-media-optimalizator.php:231
+#: svg-media-optimalizator.php:233
+#: svg-media-optimalizator.php:294
+msgid "The file is not readable or not writable."
+msgstr ""
+
+#: svg-media-optimalizator.php:237
+#, php-format
+msgid "SVG error: %s"
+msgstr ""
+
+#: svg-media-optimalizator.php:328
+#: svg-media-optimalizator.php:354
+msgid "The file is not writable."
+msgstr ""
+
+#: svg-media-optimalizator.php:346
+msgid "No saved original version."
+msgstr ""
+
+#. Plugin Name of the plugin
+#: includes/class-svgmo-admin.php:35
+#: includes/class-svgmo-admin.php:88
+#: includes/class-svgmo-admin.php:157
+msgid "SVG Media & Optimizer"
+msgstr ""
+
+#: includes/class-svgmo-admin.php:36
+msgid "SVG Media"
+msgstr ""
+
+#: includes/class-svgmo-admin.php:44
+msgid "Settings"
+msgstr ""
+
+#: includes/class-svgmo-admin.php:93
+msgid "Upload permission"
+msgstr ""
+
+#: includes/class-svgmo-admin.php:98
+msgid "Only administrators can upload SVG files"
+msgstr ""
+
+#: includes/class-svgmo-admin.php:99
+msgid "When off, anyone who can upload media can upload SVGs. Every SVG is sanitized for security."
+msgstr ""
+
+#: includes/class-svgmo-admin.php:105
+msgid "Automatic processing on upload"
+msgstr ""
+
+#: includes/class-svgmo-admin.php:108
+msgid "Compress every uploaded SVG"
+msgstr ""
+
+#: includes/class-svgmo-admin.php:111
+msgid "Convert colors → currentColor on every upload"
+msgstr ""
+
+#: includes/class-svgmo-admin.php:112
+msgid "Only turn this on if you upload almost exclusively single-color icons. Otherwise you can do it per file in the Media Library."
+msgstr ""
+
+#: includes/class-svgmo-admin.php:118
+msgid "currentColor defaults"
+msgstr ""
+
+#: includes/class-svgmo-admin.php:121
+msgid "Replace fill colors"
+msgstr ""
+
+#: includes/class-svgmo-admin.php:122
+msgid "Replace stroke colors"
+msgstr ""
+
+#: includes/class-svgmo-admin.php:127
+msgid "Compression precision"
+msgstr ""
+
+#: includes/class-svgmo-admin.php:130
+msgid "decimal places"
+msgstr ""
+
+#: includes/class-svgmo-admin.php:131
+msgid "3 works for most icons. If an SVG with a very small viewBox gets distorted, raise it to 4–5."
+msgstr ""
+
+#: includes/class-svgmo-admin.php:136
+msgid "Remove <title> and <desc> elements"
+msgstr ""
+
+#: includes/class-svgmo-admin.php:137
+msgid "Smaller file, but screen readers may use these."
+msgstr ""
+
+#: includes/class-svgmo-admin.php:145
+msgid "Open an SVG in the <strong>Media Library</strong> (or look at the attachment details right after uploading) to compress it, convert its colors to currentColor, or restore the original."
+msgstr ""
+
+#: includes/class-svgmo-admin.php:158
+msgid "The Easy SVG Support plugin is still active. Deactivate it so the two do not conflict."
+msgstr ""
+
+#: includes/class-svgmo-admin.php:189
+msgid "Are you sure you want to restore the original SVG?"
+msgstr ""
+
+#: includes/class-svgmo-admin.php:190
+msgid "An error occurred."
+msgstr ""
+
+#: includes/class-svgmo-admin.php:199
+msgid "SVG tools"
+msgstr ""
+
+#. translators: 1: original file size, 2: percentage saved
+#: includes/class-svgmo-admin.php:232
+#, php-format
+msgid "(original: %1$s, −%2$s%%)"
+msgstr ""
+
+#. translators: %d: number of colors
+#: includes/class-svgmo-admin.php:247
+#, php-format
+msgid "Colors (%d):"
+msgstr ""
+
+#: includes/class-svgmo-admin.php:255
+msgid "No fixed colors – can be recolored from Elementor"
+msgstr ""
+
+#: includes/class-svgmo-admin.php:263
+msgid "Multi-color / gradient SVG – it will become single-color after currentColor."
+msgstr ""
+
+#: includes/class-svgmo-admin.php:264
+msgid "Multi-color SVG – it will become single-color after currentColor."
+msgstr ""
+
+#: includes/class-svgmo-admin.php:271
+msgid "Compress SVG"
+msgstr ""
+
+#: includes/class-svgmo-admin.php:272
+msgid "Colors → currentColor"
+msgstr ""
+
+#: includes/class-svgmo-admin.php:279
+msgid "Restore original"
+msgstr ""
+
+#: includes/class-svgmo-admin.php:296
+msgid "Permission denied, or the file is not an SVG."
+msgstr ""
+
+#. translators: 1: size before, 2: size after
+#: includes/class-svgmo-admin.php:312
+#, php-format
+msgid "Compressed: %1$s → %2$s"
+msgstr ""
+
+#: includes/class-svgmo-admin.php:319
+msgid "Tick fill and/or stroke."
+msgstr ""
+
+#: includes/class-svgmo-admin.php:323
+msgid "Colors converted to currentColor."
+msgstr ""
+
+#: includes/class-svgmo-admin.php:327
+msgid "Original SVG restored."
+msgstr ""
+
+#: includes/class-svgmo-admin.php:330
+msgid "Unknown action."
+msgstr ""
+
+#: includes/class-svgmo-sanitizer.php:61
+#: includes/class-svgmo-sanitizer.php:122
+msgid "The SVG is not valid XML and could not be parsed."
+msgstr ""
+
+#: includes/class-svgmo-sanitizer.php:80
+msgid "The SVG file is empty."
+msgstr ""
+
+#: includes/class-svgmo-sanitizer.php:84
+msgid "Compressed (svgz) files cannot be uploaded."
+msgstr ""
+
+#: includes/class-svgmo-sanitizer.php:88
+msgid "The SVG contains an entity definition and was rejected for security reasons."
+msgstr ""
+
+#: includes/class-svgmo-sanitizer.php:125
+msgid "The root element of the file is not <svg>."
+msgstr ""
+
+#. Description of the plugin
+#: svg-media-optimalizator.php
+msgid "Upload SVGs to the Media Library with security sanitizing, one-click SVG compression and fill/stroke → currentColor conversion (for icons you can recolor in Elementor)."
+msgstr ""
