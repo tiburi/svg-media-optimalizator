@@ -4,7 +4,7 @@ Tags: svg, svg upload, media library, currentcolor, elementor
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -73,6 +73,9 @@ No. Upload plain .svg files.
 
 == Changelog ==
 
+= 1.2.1 =
+* Author information updated: SciArt Agency. No code changes.
+
 = 1.2.0 =
 * Security: sanitizing now uses the bundled enshrined/svg-sanitize library (1.1.1), with the result re-sanitized after every compression or color conversion.
 * File operations use the WordPress Filesystem API.
@@ -89,6 +92,10 @@ No. Upload plain .svg files.
 
 = 1.2.0 =
 Sanitizing now uses the enshrined/svg-sanitize library. Recommended update.
+
+== Credits ==
+
+Developed by [SciArt Agency](https://sciart.agency/). The code was written by Claude, Anthropic's AI model.
 
 == Third-party libraries ==
 

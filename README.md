@@ -12,6 +12,10 @@ Requires WordPress 6.0+ and PHP 7.4+. Translations: English (source), Hungarian 
 
 See [`readme.txt`](readme.txt) for the full description, FAQ and changelog.
 
+## Credits
+
+Developed by [SciArt Agency](https://sciart.agency/). The code was written by [Claude](https://www.anthropic.com/claude), Anthropic's AI model.
+
 ## License
 
 GPL-2.0-or-later. The bundled enshrined/svg-sanitize library is GPL-2.0-or-later as well (see `vendor-prefixed/enshrined-svg-sanitize/LICENSE`).

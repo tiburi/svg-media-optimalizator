@@ -2,11 +2,11 @@
 /**
  * Plugin Name:       SVG Media & Optimizer
  * Description:       Upload SVGs to the Media Library with security sanitizing, one-click SVG compression and fill/stroke → currentColor conversion (for icons you can recolor in Elementor).
- * Version:           1.2.0
+ * Version:           1.2.1
  * Requires at least: 6.0
  * Requires PHP:      7.4
- * Author:            tjm6f6a20696fef
- * Author URI:        https://profiles.wordpress.org/tjm6f6a20696fef/
+ * Author:            SciArt Agency
+ * Author URI:        https://sciart.agency/
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       svg-media-optimalizator
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SVGMO_VERSION', '1.2.0' );
+define( 'SVGMO_VERSION', '1.2.1' );
 define( 'SVGMO_FILE', __FILE__ );
 define( 'SVGMO_DIR', plugin_dir_path( __FILE__ ) );
 define( 'SVGMO_URL', plugin_dir_url( __FILE__ ) );

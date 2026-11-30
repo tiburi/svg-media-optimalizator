@@ -1,12 +1,12 @@
-# Copyright (C) 2026
+# Copyright (C) 2026 SciArt Agency
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: SVG Media & Optimizer 1.2.0
+"Project-Id-Version: SVG Media & Optimizer 1.2.1
 "
 "Report-Msgid-Bugs-To: 
 "
-"POT-Creation-Date: 2026-11-28 13:56+0000
+"POT-Creation-Date: 2026-11-30 13:36+0000
 "
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE
 "
